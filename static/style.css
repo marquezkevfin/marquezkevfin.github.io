@@ -161,9 +161,10 @@ img{
   width: 55%;
   aspect-ratio: 1;        /* keeps them perfectly round */
   object-fit: cover;      /* crops instead of stretching */
+  align-self: flex-end;   /* pushes it to the right */
 }
 
 .pfp-stack img:last-child {
-  align-self: flex-end;   /* pushes it to the right */
+  align-self: flex-start;
   margin-top: 10%;       /* pulls it up beside the first */
 }
