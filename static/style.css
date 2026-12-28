@@ -150,3 +150,20 @@ img{
 .project-content{
     position: absolute;
 }
+.pfp-stack {
+  display: flex;
+  flex-direction: column;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.pfp-stack img {
+  width: 60%;
+  aspect-ratio: 1;        /* keeps them perfectly round */
+  object-fit: cover;      /* crops instead of stretching */
+}
+
+.pfp-stack img:last-child {
+  align-self: flex-end;   /* pushes it to the right */
+  margin-top: -15%;       /* pulls it up beside the first */
+}
