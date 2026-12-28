@@ -158,7 +158,7 @@ img{
 }
 
 .pfp-stack img {
-  width: 75%;
+  width: 65%;
   aspect-ratio: 1;        /* keeps them perfectly round */
   object-fit: cover;      /* crops instead of stretching */
 }
