@@ -165,5 +165,5 @@ img{
 
 .pfp-stack img:last-child {
   align-self: flex-end;   /* pushes it to the right */
-  margin-top: -15%;       /* pulls it up beside the first */
+  margin-top: 10%;       /* pulls it up beside the first */
 }
