@@ -158,13 +158,13 @@ img{
 }
 
 .pfp-stack img {
-  width: 55%;
+  width: 65%;
   aspect-ratio: 1;        /* keeps them perfectly round */
   object-fit: cover;      /* crops instead of stretching */
-  align-self: flex-end;   /* pushes it to the right */
+  align-self: flex-start;
 }
 
 .pfp-stack img:last-child {
-  align-self: flex-start;
-  margin-top: 10%;       /* pulls it up beside the first */
+  align-self: flex-end;   /* pushes it to the right */
+  margin-top: 5%;       /* pulls it up beside the first */
 }
