@@ -68,15 +68,7 @@ html {
   }
   
   .headline {
-    color: white;
-  }
-  .name-headline {
-    color: white;
-    font-family: "Georgia", serif;
-    font-size: 36px;
-  }
-  .sub-headline {
-    color: white;
+    color: white
   }
 
   body {
@@ -160,23 +152,31 @@ html {
   }
   .project-wrapper {
     position: relative;
-    display: grid;            
+    display: grid;
+    gap: 20px;
   }
 
   .download-btn {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    display: flex;
-    padding: 8px;
-    border-radius: 50%;
-    background: rgba(0, 0, 0, 0.7);
+    background: none;
+    border: none;
+    padding: 0;
     color: #CCCCCC;
+    cursor: pointer;
+    align-self: center;
   }
-
+  a.download-btn {
+    display: flex;
+    width: fit-content;    
+    height: fit-content;   
+    align-self: center;
+    justify-self: center;
+    padding: 0;            
+    background: none;      
+  }
   .download-btn:hover {
-    color: #FFFFFF;
+    color: #888888;
   }
+  
   a.project h4,
   a.project p {
     color: #CCCCCC;
