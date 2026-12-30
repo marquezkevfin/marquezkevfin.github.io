@@ -68,10 +68,15 @@ html {
   }
   
   .headline {
-    color: white
+    color: white;
+  }
+  .name-headline {
+    color: white;
+    font-family: "Impact", fantasy;
+    font-size: 24;
   }
   .sub-headline {
-    color: white
+    color: white;
   }
 
   body {
