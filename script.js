@@ -35,7 +35,7 @@ function openSidebar() {
 
 function closeSidebarSoon() {
   clearTimeout(closeTimer);
-  closeTimer = setTimeout(() => sidebar.classList.remove("open"), 400);
+  closeTimer = setTimeout(() => sidebar.classList.remove("open"), 100);
 }
 
 [menuBtn, sidebar].forEach((el) => {
