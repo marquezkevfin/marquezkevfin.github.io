@@ -26,18 +26,31 @@ document.body.insertAdjacentHTML("afterbegin", headerHTML);
 const menuBtn = document.querySelector(".menu-btn");
 const sidebar = document.querySelector(".sidebar");
 
-menuBtn.addEventListener("click", () => {
-  sidebar.classList.toggle("open");
+let closeTimer;
+
+function openSidebar() {
+  clearTimeout(closeTimer);
+  sidebar.classList.add("open");
+}
+
+function closeSidebarSoon() {
+  clearTimeout(closeTimer);
+  closeTimer = setTimeout(() => sidebar.classList.remove("open"), 400);
+}
+
+[menuBtn, sidebar].forEach((el) => {
+  el.addEventListener("pointerenter", (e) => {
+    if (e.pointerType === "mouse") openSidebar();
+  });
+  el.addEventListener("pointerleave", (e) => {
+    if (e.pointerType === "mouse") closeSidebarSoon();
+  });
+});
+
+menuBtn.addEventListener("click", (e) => {
+  if (e.pointerType !== "mouse") sidebar.classList.toggle("open");
 });
 
 sidebar.addEventListener("click", (e) => {
   if (e.target.tagName === "A") sidebar.classList.remove("open");
-});
-
-menuBtn.addEventListener("mouseenter", () => {
-  sidebar.classList.add("open");
-});
-
-sidebar.addEventListener("mouseleave", () => {
-  sidebar.classList.remove("open");
 });
