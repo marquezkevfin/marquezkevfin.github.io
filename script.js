@@ -34,6 +34,10 @@ sidebar.addEventListener("click", (e) => {
   if (e.target.tagName === "A") sidebar.classList.remove("open");
 });
 
+menuBtn.addEventListener("mouseenter", () => {
+  sidebar.classList.add("open");
+});
+
 sidebar.addEventListener("mouseleave", () => {
   sidebar.classList.remove("open");
 });
