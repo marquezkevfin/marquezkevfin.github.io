@@ -70,6 +70,9 @@ html {
   .headline {
     color: white
   }
+  .sub-headline {
+    color: white
+  }
 
   body {
     margin: 0;
