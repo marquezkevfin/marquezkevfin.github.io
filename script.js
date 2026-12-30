@@ -11,7 +11,7 @@ const headerHTML = `
 </header>
 
 <aside class="sidebar">
-  <a class="nav-link" href="static\images\kevin-marquez-resume.pdf" target="_blank" rel="noopener">Resume</a>
+  <a class="nav-link" href="./static/images/kevin-marquez-resume.pdf" target="_blank" rel="noopener">Resume</a>
   <a href="index.html#top">Home</a>
   <a href="index.html#about">About Me</a>
   <a href="index.html#projects">Projects</a>
