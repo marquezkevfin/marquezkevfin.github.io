@@ -224,3 +224,59 @@ html {
     border-color: #888888;
   }
 }
+  .back-link {
+    position: fixed;
+    top: 60px;
+    left: 10px;
+    z-index: 8;
+    display: flex;
+    align-items: center;
+    color: #CCCCCC;
+    text-decoration: none;
+  }
+  .back-text {
+    max-width: 0;            
+    overflow: hidden;
+    white-space: nowrap;
+    opacity: 0;
+    transform: translateX(-10px);
+    transition: 0.3s;
+  }
+  .back-link:hover .back-text,
+  .back-link:focus-visible .back-text {
+    max-width: 200px;
+    margin-left: 10px;
+    opacity: 1;
+    transform: translateX(0);
+  }
+  .pages-box {
+    width: 100%;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    line-height: 1.6;
+  }
+  #pages {
+    padding-left: 0px;
+    padding-right: 0px;
+    }
+  .pages-grid {
+    display: grid;
+    grid-template-columns: 3fr 2fr;  
+    gap: 32px;
+    align-items: center;
+  }
+  .pages-image img {
+    display: block;
+    width: 100%;
+    height: auto;          
+  }
+  .pages-text {
+  text-align: left;
+  }
+  
+  @media (max-width: 700px) {
+    .pages-grid {
+      grid-template-columns: 1fr;  
+    }
+  }
